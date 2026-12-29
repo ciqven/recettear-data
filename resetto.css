@@ -1,0 +1,265 @@
+html, body {
+	width:100%;
+	height:100%;
+	margin:0px;
+	border-width:0px;
+	overflow:hidden;
+	background-color:#5B423B;
+	color:#D2AA8F;
+	font-size:1em;
+	
+	min-width:740px;
+	min-height:540px;
+}
+
+table {
+	width:100%;
+	height:100%;
+}
+
+table th {
+	text-align:left;
+}
+
+#header, #footer, #data {
+	width:100%;
+	left:0%;
+	
+}
+
+#header {
+	height:7%;
+	
+	position:absolute;
+	top:0%;
+	
+	
+	background-color:#634841;
+}
+
+#footer {
+	height:8%;
+	position:absolute;
+	top:92%;
+	background-color:#634841;
+}
+
+#data {
+	height:85%;
+	position:absolute;
+	top:7%;
+	overflow:auto;
+	
+	overflow-x:hidden;
+	overflow-y:auto;
+}
+
+#wktk_logo {
+	height:100%;
+	
+	position:absolute;
+	top:0%;
+	left:2%;
+	
+	cursor:pointer;
+}
+
+#toggle_profitrep {
+	height:100%;
+	
+	position:absolute;
+	top:0%;
+	right:1%;
+	
+	cursor:pointer;
+}
+
+.cell_name {
+	width:12%;
+	text-align:center;
+}
+
+.div_portrait {
+	height:220px;
+	font-size:3.5em;
+	
+	position:absolute;
+	top:5px;
+	left:5px;
+	border: 3px inset #BFA16C;
+}
+
+.div_portrait img {
+	height:100%;
+}
+
+.span_portraitname {
+	position:absolute;
+	top:5px;
+	left:205px;
+	
+	font-size:3em;
+}
+
+.span_readmore {
+	position:absolute;
+	bottom:5px;
+	right:5px;
+	
+	font-style:italic;
+	color:#AB7C6B;
+}
+
+.cell_prices, .cell_priceb {
+	width:7%;
+	text-align:right;
+}
+
+.cell_rep {
+	width:8%;
+	text-align:center;
+}
+
+.cell_budget {
+	width:10%;
+	text-align:right;
+}
+
+.cell_cat {
+	text-align:center;
+}
+
+.cell_prices {
+	background-color:#3B4D5B;
+}
+
+.cell_priceb {
+	background-color:#455B3B;
+}
+
+.btn_repdown {
+	display:inline-block;
+	width:15px;
+	height:15px;
+	background-image:url('/web/20220920053800im_/http://www.rct.wekateka.com/res/min24.png');
+}
+
+.btn_repup {
+	display:inline-block;
+	width:15px;
+	height:15px;
+	background-image:url('/web/20220920053800im_/http://www.rct.wekateka.com/res/plus24.png');
+}
+
+.spn_rep {
+	
+	margin-left:0.5em;
+	margin-right:0.5em;
+}
+
+.spn_hover {
+	border-style:none none dotted none;
+	border-color:#D2AA8F;
+	cursor:
+}
+
+.spn_hover:hover {
+	color:#F1CFC9;
+	border-color:#F1CFC9;
+}
+
+.popup {
+	display:none;
+	
+	position:fixed;
+	z-index:5;
+	
+	border: 2px outset #4B3B36;
+	background-color:#4B3B36;
+}
+
+.popup_customer {
+	top:9%;
+	height:83%;
+	left:13%;
+	width:80%;
+	overflow:hidden;
+}
+
+.popup_wktk {
+	top:20%;
+	height:60%;
+	left:25%;
+	width:50%;
+	overflow:hidden;
+}
+
+.spn_name {
+	cursor:pointer;
+}
+
+.div_atmos {
+	width:287px;
+	height:240px;
+	
+	position:absolute;
+	right:5px;
+	top:5px;
+	
+	background-image:url('/web/20220920053800im_/http://www.rct.wekateka.com/res/atmos.png');
+	overflow:hidden;
+}
+
+.atmos_target {
+	width:32px;
+	height:32px;
+	background-image:url('/web/20220920053800im_/http://www.rct.wekateka.com/res/target.png');
+	position:absolute;
+}
+
+.p_misc {
+	width:37%;
+	height:170px;
+	
+	position:absolute;
+	left:205px;
+	top:50px;
+}
+
+.popup_profitrep {
+	width:350px;
+}
+
+.price_n {
+	color:#D4D4D4;
+}
+
+.price_h {
+	color:#C67C82;
+}
+
+.price_l, .price_c {
+	color:#7C91C6;
+}
+
+
+/*
+     FILE ARCHIVED ON 05:38:00 Sep 20, 2022 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 09:08:29 Jun 30, 2024.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  captures_list: 1.096
+  exclusion.robots: 0.097
+  exclusion.robots.policy: 0.085
+  esindex: 0.014
+  cdx.remote: 28.399
+  LoadShardBlock: 210.304 (3)
+  PetaboxLoader3.datanode: 386.7 (4)
+  PetaboxLoader3.resolve: 134.11 (2)
+  load_resource: 546.463
+*/
