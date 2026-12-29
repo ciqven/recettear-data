@@ -7,13 +7,13 @@ function toggleProfit() {
 		$('.data_selln, .data_sellh, .data_selll, .data_sellc, .data_buyn, .data_buyh, .data_buyl, .data_buyc').each(function(index){
 				$(this).text($(this).attr("data-rct-profit"));
 			});
-		$('#toggle_profitrep').attr("src","/res/profit.png");
+		$('#toggle_profitrep').attr("src","res/profit.png");
 		$(".popup_profitrep").text("Currently showing percentages offering maximum profit, while avoiding haggeling. Click to change percentages to display more customer-friendly prices, leading to increased reputation and merchant XP at the cost of some profit.");
 	} else {
 		$('.data_selln, .data_sellh, .data_selll, .data_sellc, .data_buyn, .data_buyh, .data_buyl, .data_buyc').each(function(index){
 				$(this).text($(this).attr("data-rct-rep"));
 			});
-		$('#toggle_profitrep').attr("src","/res/rep.png");
+		$('#toggle_profitrep').attr("src","res/rep.png");
 		$(".popup_profitrep").text("Currently showing percentages close to (Near) Pin prices, leading to increased customer reputation and Merchant XP. Click to change percentages to more profit-oriented ones.");
 	}
 }
@@ -617,7 +617,7 @@ function addCustomer(c) {
 	divPortrait.addClass("div_portrait");
 	if (c.image != null) {
 		var imgPortrait = $(document.createElement("img"));
-		imgPortrait.attr("src","/res/"+c.image);
+		imgPortrait.attr("src","res/"+c.image);
 		divPortrait.append(imgPortrait);
 	} else {
 		divPortrait.text("?");
@@ -846,9 +846,9 @@ $( document ).ready(function() {
 	$('body').append(popup_wktk);
 	
 	//Other events
-	$("#wktk_logo").click(function(){
-			window.open("https://web.archive.org/web/20220920053801/http://www.wekateka.com", '_blank');
-		});
+	//$("#wktk_logo").click(function(){
+	//		window.open("https://web.archive.org/web/20220920053801/http://www.wekateka.com", '_blank');
+	//	});
 		
 	$("#wktk_logo").hover(function(){			
 			popup_wktk.show();
